@@ -1,0 +1,39 @@
+# --- Core scientific libraries ---
+scipy==1.7.0
+pandas
+matplotlib
+scikit-learn
+scikit-image==0.18.3
+opencv-python-headless
+h5py
+tables
+
+# --- PyTorch stack ---
+torch==2.1.2
+torchvision==0.16.2
+
+# --- Jupyter environment ---
+jupyterlab
+ipython==7.28.0
+ipywidgets==7.6.5
+
+# --- Machine learning / signal processing ---
+autorank==1.1.1
+mediapipe==0.10.5
+tensorflow==2.10.1
+
+# --- Vision / Deep learning tools ---
+face-alignment==1.3.5
+facenet-pytorch==2.5.2
+retina-face==0.0.12
+moviepy==1.0.3
+imagehash==4.2.1
+XlsxWriter==3.1.9
+
+# --- Extra visualization / utility ---
+japanize-matplotlib
+grad-cam
+pytorchvideo
+Pillow
+
+nbstripout
