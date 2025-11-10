@@ -1,4 +1,0 @@
-# Jupyter Notebookの出力を自動的に削除
-*.ipynb filter=nbstripout
-
-
